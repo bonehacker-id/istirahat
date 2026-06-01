@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>12 Branch Monitor (Scaled & Large Text)</title>
+    <style>
+        :root {
+            /* ⚙️ ADJUST YOUR IFRAME ZOOM HERE ⚙️ */
+            --iframe-zoom: 0.55; 
+            
+            --iframe-width: calc(100% / var(--iframe-zoom));
+            --iframe-height: calc(100% / var(--iframe-zoom));
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 10px;
+            background-color: #111;
+        }
+        .dashboard {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); 
+            grid-template-rows: repeat(3, 1fr);    
+            gap: 10px;
+            height: 96vh; 
+        }
+        .monitor-box {
+            background-color: #222;
+            border-radius: 4px;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            border: 1px solid #444;
+        }
+        
+        /* ⚙️ BRANCH NAME TEXT SETTINGS ⚙️ */
+        .branch-name {
+            background-color: #0078D7;
+            color: white;
+            text-align: center;
+            padding: 10px;          /* Increased padding for the larger text */
+            font-size: 22px;        /* Made the font size much bigger */
+            font-weight: 900;       /* Made the text extra bold */
+            text-transform: uppercase;
+            letter-spacing: 1px;    /* Spaces the letters out slightly */
+            z-index: 10;
+        }
+
+        .iframe-wrapper {
+            flex-grow: 1;
+            position: relative;
+            overflow: hidden;
+        }
+        iframe {
+            width: var(--iframe-width);
+            height: var(--iframe-height);
+            transform: scale(var(--iframe-zoom));
+            transform-origin: 0 0;
+            border: none;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="dashboard">
+    <div class="monitor-box"><div class="branch-name">Purwokerto</div><div class="iframe-wrapper"><iframe src="https://data2.bonehacker.top/publik/antrean/monitoring/3"></iframe></div></div>
+    <div class="monitor-box"><div class="branch-name">Purbalingga</div><div class="iframe-wrapper"><iframe src="https://data2.bonehacker.top/publik/antrean/monitoring/5"></iframe></div></div>
+    <div class="monitor-box"><div class="branch-name">Banjarnegara</div><div class="iframe-wrapper"><iframe src="https://data2.bonehacker.top/publik/antrean/monitoring/6"></iframe></div></div>
+    <div class="monitor-box"><div class="branch-name">Cilacap</div><div class="iframe-wrapper"><iframe src="https://data2.bonehacker.top/publik/antrean/monitoring/7"></iframe></div></div>
+    <div class="monitor-box"><div class="branch-name">Pemalang</div><div class="iframe-wrapper"><iframe src="https://data2.bonehacker.top/publik/antrean/monitoring/10"></iframe></div></div>
+    <div class="monitor-box"><div class="branch-name">Brebes</div><div class="iframe-wrapper"><iframe src="https://data2.bonehacker.top/publik/antrean/monitoring/11"></iframe></div></div>
+    <div class="monitor-box"><div class="branch-name">Kebumen</div><div class="iframe-wrapper"><iframe src="https://data2.bonehacker.top/publik/antrean/monitoring/14"></iframe></div></div>
+    <div class="monitor-box"><div class="branch-name">Kedungreja</div><div class="iframe-wrapper"><iframe src="https://data2.bonehacker.top/publik/antrean/monitoring/23"></iframe></div></div>
+    <div class="monitor-box"><div class="branch-name">Tasikmalaya</div><div class="iframe-wrapper"><iframe src="https://data2.bonehacker.top/publik/antrean/monitoring/27"></iframe></div></div>
+    <div class="monitor-box"><div class="branch-name">Sleman</div><div class="iframe-wrapper"><iframe src="https://data2.bonehacker.top/publik/antrean/monitoring/29"></iframe></div></div>
+    <div class="monitor-box"><div class="branch-name">Bumiayu</div><div class="iframe-wrapper"><iframe src="https://data2.bonehacker.top/publik/antrean/monitoring/31"></iframe></div></div>
+    <div class="monitor-box"><div class="branch-name">Tegal</div><div class="iframe-wrapper"><iframe src="https://data2.bonehacker.top/publik/antrean/monitoring/32"></iframe></div></div>
+</div>
+
+</body>
+</html>
